@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <rect x="20" y="20" width="560" height="710" rx="16" fill="none" stroke="#9a9a9a" stroke-opacity=".3"/>
+
+  <!-- kaki -->
+  <rect x="264" y="528" width="28" height="94" fill="#b4b4b4" stroke="#9a9a9a" stroke-opacity=".35" stroke-width="3"/>
+  <rect x="308" y="528" width="28" height="94" fill="#b4b4b4" stroke="#9a9a9a" stroke-opacity=".35" stroke-width="3"/>
+
+  <!-- sepatu -->
+  <rect x="248" y="622" width="54" height="34" rx="15" fill="#2b2b2b" stroke="#9a9a9a" stroke-opacity=".45" stroke-width="3"/>
+  <rect x="298" y="622" width="54" height="34" rx="15" fill="#2b2b2b" stroke="#9a9a9a" stroke-opacity=".45" stroke-width="3"/>
+
+  <!-- dress -->
+  <path d="M252 138 Q300 180 348 138 L376 158 L356 300 L444 534 L156 534 L244 300 L224 158 Z"
+        fill="#5e5e5e" stroke="#9a9a9a" stroke-opacity=".5" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- lipatan rok -->
+  <path d="M300 330 L300 528" stroke="#9a9a9a" stroke-opacity=".25" stroke-width="3"/>
+  <path d="M244 340 L204 528 M356 340 L396 528" stroke="#9a9a9a" stroke-opacity=".2" stroke-width="3"/>
+
+  <!-- belt -->
+  <path d="M244 294 L356 294 L361 326 L239 326 Z" fill="#1a1a1a" stroke="#9a9a9a" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round"/>
+
+  <text x="300" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9a9a9a" fill-opacity=".35">public/outfits/outfit-3.svg</text>
+</svg>
